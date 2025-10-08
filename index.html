@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LCM Monster Adventure!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated math background -->
+  <div class="animated-math-bg"></div>
+
+  <!-- Landing Page -->
+  <div class="landing" id="landingScreen">
+    <div class="landing-content">
+      <h1 class="math-title">🔢 Are You Ready to Play?</h1>
+      <p class="math-subtitle">Enter the fun world of the LCM Monster! Learn with play :)</p>
+      <button class="start-btn" id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <!-- Main Game Container -->
+  <div class="container" id="mainGame" style="display:none;">
+    <h1>🐉 LCM Monster 🐉</h1>
+
+    <!-- Monster Emoji instead of Canvas -->
+    <div class="monster-emoji" id="monsterEmoji">😐</div>
+
+    <p id="monsterMessage"></p>
+    <p id="timer" class="timer"></p>
+
+    <div class="progress-bar-background">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+
+    <p id="question" class="question"></p>
+
+    <div class="options" id="options"></div>
+
+    <div class="lives-score">
+      <p class="lives">Lives: <span id="lives">♥♥♥</span></p>
+      <p class="score">Score: <span id="score">0</span></p>
+    </div>
+
+    <div class="button-row">
+      <button id="skipBtn">Skip</button>
+      <button id="nextBtn" disabled>Next</button>
+    </div>
+
+    <button class="hint-btn" id="hintBtn">Need a Hint?</button>
+
+    <div id="hintArea"></div>
+    <div id="feedback"></div>
+  </div>
+
+  <div id="confetti-holder"></div>
+
+  <audio id="correct-sound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_115b9b4a03.mp3" preload="auto"></audio>
+  <audio id="wrong-sound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_118b2b3c25.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
